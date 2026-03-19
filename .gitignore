@@ -1,0 +1,22 @@
+# Environment variables — never commit secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Data and index files (large, generated locally)
+data/
+images/
+index/
+
+# OS
+.DS_Store
+Thumbs.db
